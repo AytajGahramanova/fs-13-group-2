@@ -87,3 +87,39 @@
 /* ! Samir start */
 
 /* ! Samir end */
+
+
+
+
+/* ?Azada start */
+.signUp{
+    .signUp-wrapper{
+        display: flex;
+    }
+
+   .form-wrapper{
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     
+     gap: 30px;
+
+     padding: 0 20px 0 135px;
+
+     form{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 30px;
+        input{
+            width: 370px;
+            padding-bottom:  8px;
+            border: none;
+            border-bottom: 1px solid rgba(0, 0, 0, 1);
+        }
+    }
+   }
+
+}
+
+/* ?Azada end */
