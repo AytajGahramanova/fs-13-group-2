@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 :root{
     --color-bg: #FFFFFF;
     --color-primary: #363738;
@@ -10,8 +13,20 @@
     --color-button2: #DB4444;
     --color-button-hover: #E07575;
     --color-button-hover2: #A0BCE0;
-    --box-shadow: 0px 2px 10px 2px #00000033;
-    --box-shadow: 0px 1px 13px 0px #0000000D;
+    --box-shadow1: 0px 2px 10px 2px #00000033;
+    --box-shadow2: 0px 1px 13px 0px #0000000D;
+    --font-family-poppins: "Poppins", sans-serif;
+    --font-family-inter: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: var(--font-family-poppins);
 }
 
 .container{
@@ -20,11 +35,6 @@
     margin: 0 auto;
 }
 /* ? one for all */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 /* *Header start* */
 
