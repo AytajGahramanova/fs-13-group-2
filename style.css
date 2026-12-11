@@ -163,25 +163,126 @@ body {
     flex-direction: column;
     justify-content: center;
 
+    width: 370px;
     gap: 30px;
+    padding: 0 129px 0 135px;
+    h5 {
+      width: 371px;
+      font-family: var(--font-family-inter);
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 30px;
+    }
 
-    padding: 0 20px 0 135px;
-
+    p {
+      width: 191px;
+      font-family: var(--font-family-poppins);
+      font-size: 16px;
+      line-height: 24px;
+    }
     form {
       display: flex;
       flex-direction: column;
       justify-content: space-around;
+      width: 371px;
       gap: 30px;
-
       input {
         width: 370px;
         padding-bottom: 8px;
         border: none;
-        border-bottom: 1px solid rgba(0, 0, 0, 1);
+        border-bottom: 1px solid var(--color-primary);
+        font-family: var(--font-family-poppins);
+        outline: none;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 16px 0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .create-btn {
+        background-color: var(--color-button-hover);
+        border: none;
+        color: var(--color-text1);
+      }
+
+      .create-btn:hover {
+        background-color: var(--color-button2);
+      }
+
+      .google-btn {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        padding: 16px;
+        border: 1px solid var(--color-text2);
+        background-color: var(--color-bg);
+        font-family: var(--font-family-poppins);
+        font-size: 16px;
+        line-height: 24px;
+        img {
+          width: 24px;
+          height: 24px;
+        }
+      }
+
+      .google-btn:hover {
+        background-color: var(--color-primary);
+        color: var(--color-text1);
+      }
+    }
+
+    .signUp-end-text {
+      width: 371px;
+      display: flex;
+      justify-content: center;
+      font-family: var(--font-family-poppins);
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--color-primary);
+
+      .end-text {
+        color: var(--color-primary);
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--color-primary);
       }
     }
   }
 }
+
+.login-button-wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .login-btn {
+        width: 30% ;
+        padding: 16px 0;
+        border-radius: 6px;
+        cursor: pointer;
+        background-color: var(--color-button-hover);
+        border: none;
+        color: var(--color-text1);
+      }
+
+      .login-btn:hover {
+        background-color: var(--color-button2);
+      }
+
+       a {
+        text-decoration: none;
+        color: var(--color-button2);
+      }
+
+
+   
+  }
+
 
 /* ?Azada end */
 
