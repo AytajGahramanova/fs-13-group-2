@@ -548,4 +548,144 @@ body {
   }
 }
 
+.managers-section {
+  margin-top: 70px;
+  margin-bottom: 140px;
+
+  .manager-cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+
+    .manager-card {
+      width: 370px;
+      height: 564px;
+      gap: 32px;
+
+      .manager-image {
+        width: 100%;
+        height: 430px;
+        border-radius: 4px;
+        margin-bottom: 32px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+
+      .manager-info {
+        h4 {
+          font-family: var(--font-family-inter);
+          font-weight: 500;
+          font-size: 32px;
+          line-height: 30px;
+          letter-spacing: 4%;
+          margin-bottom: 8px;
+        }
+
+        p {
+          font-family: var(--font-family-poppins);
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          margin-bottom: 16px;
+        }
+
+        .manager-icons {
+          display: flex;
+          align-items: center;
+          gap: 16px;
+
+          img {
+            width: 24px;
+            height: 24px;
+            filter: brightness(0);
+          }
+        }
+      }
+    }
+  }
+
+  .managers-slide-bars {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    .slide-bar {
+      width: 12px;
+      height: 12px;
+      background-color: #b3b3b3;
+      border-radius: 50%;
+    }
+
+    .slide-bar-border {
+      width: 16px;
+      height: 16px;
+      border: 2px solid #b3b3b3;
+      border-radius: 50%;
+    }
+
+    .slide-bar.selected {
+      border: 1px solid white;
+      background-color: var(--color-secondary3);
+    }
+  }
+}
+
+.services-section {
+  margin-top: 70px;
+  margin-bottom: 70px;
+
+  .services {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 88px;
+
+    .service {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 24px;
+
+      .service-icon {
+        width: 80px;
+        height: 80px;
+        border: 10px solid #c1c1c1;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .service-info {
+        h4 {
+          font-family: var(--font-family-poppins);
+          font-weight: 600;
+          font-size: 20px;
+          line-height: 28px;
+          letter-spacing: 0%;
+          margin-bottom: 8px;
+        }
+        p {
+          font-family: var(--font-family-poppins);
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 21px;
+          letter-spacing: 0%;
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
 /* ? Umid end */
