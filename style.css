@@ -141,6 +141,7 @@ body {
     }
   }
 }
+
 /* *Header end*/
 
 /* *Footer start*/
@@ -161,6 +162,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
+
     width: 370px;
     gap: 30px;
     padding: 0 129px 0 135px;
@@ -276,6 +278,143 @@ body {
         text-decoration: none;
         color: var(--color-button2);
       }
-}
+
+
+   
+  }
+
 
 /* ?Azada end */
+
+/* ? Umid start */
+
+.our-story-section {
+  display: flex;
+  align-items: center;
+  gap: 75px;
+  position: relative;
+  height: 609px;
+  margin-top: 70px;
+  margin-bottom: 70px;
+
+  .our-story-texts {
+    max-width: 525px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    h1 {
+      font-family: var(--font-family-inter);
+      font-weight: 600;
+      font-size: 54px;
+      line-height: 64px;
+      letter-spacing: 6%;
+      margin-bottom: 28px;
+    }
+
+    p {
+      font-family: var(--font-family-poppins);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 26px;
+      letter-spacing: 0%;
+      margin: 12px 0;
+    }
+  }
+
+  .our-story-image {
+    width: 50%;
+    height: 100%;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.statistics-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 70px;
+  margin-bottom: 70px;
+
+  .statistics-card {
+    border: 1px solid #0000004d;
+    width: 270px;
+    height: 230px;
+    border-radius: 4px;
+    border-width: 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    transition: 300ms;
+
+    &:hover {
+      background-color: var(--color-secondary3);
+      color: white;
+      box-shadow: var(--box-shadow1);
+
+      .statistics-icon {
+        background-color: white;
+
+        img {
+          filter: brightness(0);
+        }
+      }
+    }
+
+    .statistics-icon {
+      width: 80px;
+      height: 80px;
+      background-color: black;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 12px solid #c1c1c1;
+      transition: 200ms;
+
+      img {
+        filter: brightness(0) invert(1);
+        transition: 200ms;
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+    .statistics-number {
+      h4 {
+        font-family: var(--font-family-inter);
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 30px;
+        letter-spacing: 4%;
+      }
+    }
+
+    .statistics-info {
+      p {
+        font-family: var(--font-family-poppins);
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        text-align: center;
+      }
+    }
+  }
+}
+
+/* ? Umid end */
