@@ -27,11 +27,14 @@
 
 body {
   font-family: var(--font-family-poppins);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .container {
   max-width: 1440px;
-  width: 90%;
+  width: 85%;
   margin: 0 auto;
 }
 
@@ -106,9 +109,6 @@ body {
             line-height: 24px;
             text-decoration: none;
             color: #000000;
-            font-weight: 400;
-            font-size: 16px;
-            line-height: 24px;
           }
 
           .header-menu-link:hover {
@@ -146,6 +146,136 @@ body {
 
 /* *Footer start*/
 
+.footer {
+  background-color: #000000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: auto;
+
+  .footer-top {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    margin-bottom: 60px;
+    color: #fafafa;
+    gap: 87px;
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+
+      .footer-logo {
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 24px;
+        letter-spacing: 3%;
+      }
+
+      .footer-title {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 28px;
+      }
+
+      .footer-text {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+      }
+
+      .footer-form {
+        border: 1.5px solid #fafafa;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        padding: 12px 12px 12px 16px;
+
+        .footer-input {
+          background-color: #000000;
+          border: none;
+          outline: none;
+          width: 130px;
+        }
+      }
+
+      /* footer list */
+      .footer-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .footer-item {
+          .footer-link {
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            color: #fafafa;
+          }
+        }
+      }
+
+      .footer-app-note {
+        font-weight: 500;
+        font-size: 12px;
+        line-height: 18px;
+        opacity: 70%;
+      }
+
+      .footer-app-links {
+        display: flex;
+        gap: 10px;
+
+        .footer-store-badges {
+          display: flex;
+          flex-direction: column;
+          gap: 9px;
+        }
+      }
+
+      .footer-socials {
+        display: flex;
+        justify-content: space-between;
+        width: 168px;
+      }
+    }
+
+    .support {
+      width: 200px;
+    }
+
+    .list {
+      width: 172px;
+    }
+
+    .quick-link {
+      width: 157px;
+    }
+  }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+    padding-bottom: 24px;
+    color: #f9f9f933;
+    gap: 6px;
+    border-top: 1px solid #141414;
+
+    .footer-copyright-icon {
+      filter: brightness(1) saturate(100%);
+      opacity: 0.2;
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
 /* *Footer end*/
 
 /* ! Samir start */
@@ -166,6 +296,7 @@ body {
     width: 370px;
     gap: 30px;
     padding: 0 129px 0 135px;
+
     h5 {
       width: 371px;
       font-family: var(--font-family-inter);
@@ -180,12 +311,14 @@ body {
       font-size: 16px;
       line-height: 24px;
     }
+
     form {
       display: flex;
       flex-direction: column;
       justify-content: space-around;
       width: 371px;
       gap: 30px;
+
       input {
         width: 370px;
         padding-bottom: 8px;
@@ -222,6 +355,7 @@ body {
         font-family: var(--font-family-poppins);
         font-size: 16px;
         line-height: 24px;
+
         img {
           width: 24px;
           height: 24px;
@@ -260,6 +394,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+
   .login-btn {
     width: 30%;
     padding: 16px 0;
