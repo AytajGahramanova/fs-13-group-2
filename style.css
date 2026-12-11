@@ -1,161 +1,281 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
-:root{
-    --color-bg: #FFFFFF;
-    --color-primary: #363738;
-    --color-text1: #FAFAFA;
-    --color-text2: #7D8184;
-    --color-secondary1: #F5F5F5;
-    --color-secondary2: #FEFAF1;
-    --color-secondary3: #DB4444;
-    --color-button1: #00FF66;
-    --color-button2: #DB4444;
-    --color-button-hover: #E07575;
-    --color-button-hover2: #A0BCE0;
-    --box-shadow1: 0px 2px 10px 2px #00000033;
-    --box-shadow2: 0px 1px 13px 0px #0000000D;
-    --font-family-poppins: "Poppins", sans-serif;
-    --font-family-inter: "Inter", sans-serif;
+:root {
+  --color-bg: #ffffff;
+  --color-primary: #363738;
+  --color-text1: #fafafa;
+  --color-text2: #7d8184;
+  --color-secondary1: #f5f5f5;
+  --color-secondary2: #fefaf1;
+  --color-secondary3: #db4444;
+  --color-button1: #00ff66;
+  --color-button2: #db4444;
+  --color-button-hover: #e07575;
+  --color-button-hover2: #a0bce0;
+  --box-shadow1: 0px 2px 10px 2px #00000033;
+  --box-shadow2: 0px 1px 13px 0px #0000000d;
+  --font-family-poppins: "Poppins", sans-serif;
+  --font-family-inter: "Inter", sans-serif;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    font-family: var(--font-family-poppins);
+body {
+  font-family: var(--font-family-poppins);
 }
 
-.container{
-    max-width: 1440px;
-    width: 90%;
-    margin: 0 auto;
+.container {
+  max-width: 1440px;
+  width: 90%;
+  margin: 0 auto;
 }
+
 /* ? one for all */
 
 /* *Header start* */
-
 .header {
+  .header-bg {
+    background-color: #000000;
+  }
 
-    .header-top {
-        width: 1440px;
-        height: 48px;
-        background-color: #a19393;
+  .header-top {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fafafa;
+
+    .header-promo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .header-promo-text {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 21px;
+        letter-spacing: 0%;
+      }
+
+      .header-promo-link {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        color: #fafafa;
+      }
+    }
+
+    .header-lang {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: #f9f9f9;
+      background-color: #000000;
+      border: none;
+    }
+  }
+
+  .header-main {
+    padding: 40px 0 16px 0;
+    border-bottom: 1px solid #b3b3b3;
+
+    .header-main-div {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      height: 38px;
+
+      .header-menu {
+        display: flex;
+        gap: 57px;
+
+        .header-menu-item {
+          list-style: none;
+
+          .header-menu-link {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            text-decoration: none;
+            color: #000000;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+          }
+
+          .header-menu-link:hover {
+            text-decoration: underline #808080;
+            text-underline-offset: 5px;
+          }
+        }
+      }
+
+      .header-actions {
         display: flex;
         align-items: center;
+        gap: 16px;
 
-        .header-inside-div {
-            color: #fafafa;
-            display: flex;
-            justify-content: center;
-            width: 859px;
-            height: 24px;
-            margin: 12px 136px 12px 445px;
-        }
+        .header-search {
+          border: none;
+          border-radius: 4px;
+          background-color: var(--color-secondary1);
+          display: flex;
+          align-items: center;
+          padding: 10px 10px 10px 20px;
 
-
-        .header-promo {
-            display: flex;
-            align-items: center;
-            margin-right: 231px;
-            gap: 8px;
-
-            .header-promo-text {
-
-                font-weight: 400;
-                font-size: 14px;
-                line-height: 21px;
-                letter-spacing: 0%;
-
-
-            }
-
-            .header-promo-link {
-                font-weight: 600;
-                font-size: 14px;
-                line-height: 24px;
-                letter-spacing: 0%;
-                color: #FAFAFA;
-            }
-        }
-
-        .header-lang {
-            font-weight: 400;
-            font-size: 14px;
-            line-height: 21px;
-            letter-spacing: 0%;
-            color: #f9f9f9;
-            background-color: #000000;
+          .header-search-input {
             border: none;
+            background-color: var(--color-secondary1);
+            outline: none;
+          }
         }
-
+      }
     }
-
-    .header-main {
-        padding: 40px 135px 16px 135px;
-
-        .header-main-div {
-            display: flex;
-            flex-direction: row;
-            justify-content: space-between;
-            width: 1170px;
-            height: 38px;
-        }
-    }
+  }
 }
-
 /* *Header end*/
 
 /* *Footer start*/
 
 /* *Footer end*/
 
-
-
 /* ! Samir start */
 
 /* ! Samir end */
 
-
-
-
-
 /* ?Azada start */
-.signUp{
-    .signUp-wrapper{
-        display: flex;
+.signUp {
+  .signUp-wrapper {
+    display: flex;
+  }
+
+  .form-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 370px;
+    gap: 30px;
+    padding: 0 129px 0 135px;
+    h5 {
+      width: 371px;
+      font-family: var(--font-family-inter);
+      font-size: 36px;
+      font-weight: 500;
+      line-height: 30px;
     }
 
-   .form-wrapper{
-     display: flex;
-     flex-direction: column;
-     justify-content: center;
-     width: 370px;
-     gap: 30px;
-     padding: 0 129px 0 135px;
-     h1{
-        width: 371px;
-        font-family: var(--font-family-inter);
-        font-size: 36px;
-     }
-     form{
+    p {
+      width: 191px;
+      font-family: var(--font-family-poppins);
+      font-size: 16px;
+      line-height: 24px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      width: 371px;
+      gap: 30px;
+      input {
+        width: 370px;
+        padding-bottom: 8px;
+        border: none;
+        border-bottom: 1px solid var(--color-primary);
+        font-family: var(--font-family-poppins);
+        outline: none;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 16px 0;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .create-btn {
+        background-color: var(--color-button-hover);
+        border: none;
+        color: var(--color-text1);
+      }
+
+      .create-btn:hover {
+        background-color: var(--color-button2);
+      }
+
+      .google-btn {
         display: flex;
-        flex-direction: column;
-        justify-content: space-around;
-        gap: 30px;
-        input{
-            width: 370px;
-            padding-bottom:  8px;
-            border: none;
-            border-bottom: 1px solid rgba(0, 0, 0, 1);
-            font-family: var(--font-family-poppins);
+        justify-content: center;
+        gap: 10px;
+        padding: 16px;
+        border: 1px solid var(--color-text2);
+        background-color: var(--color-bg);
+        font-family: var(--font-family-poppins);
+        font-size: 16px;
+        line-height: 24px;
+        img {
+          width: 24px;
+          height: 24px;
         }
-    }
-   }
+      }
 
+      .google-btn:hover {
+        background-color: var(--color-primary);
+        color: var(--color-text1);
+      }
+    }
+
+    .signUp-end-text {
+      width: 371px;
+      display: flex;
+      justify-content: center;
+      font-family: var(--font-family-poppins);
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--color-primary);
+
+      .end-text {
+        color: var(--color-primary);
+      }
+
+      a {
+        text-decoration: none;
+        color: var(--color-primary);
+      }
+    }
+  }
+}
+
+.login-button-wrapper{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .login-btn {
+        width: 30% ;
+        padding: 16px 0;
+        border-radius: 6px;
+        cursor: pointer;
+        background-color: var(--color-button-hover);
+        border: none;
+        color: var(--color-text1);
+      }
+
+      .login-btn:hover {
+        background-color: var(--color-button2);
+      }
+
+       a {
+        text-decoration: none;
+        color: var(--color-button2);
+      }
 }
 
 /* ?Azada end */
