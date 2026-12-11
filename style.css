@@ -133,11 +133,14 @@ body{
      display: flex;
      flex-direction: column;
      justify-content: center;
-     
+     width: 370px;
      gap: 30px;
-
-     padding: 0 20px 0 135px;
-
+     padding: 0 129px 0 135px;
+     h1{
+        width: 371px;
+        font-family: var(--font-family-inter);
+        font-size: 36px;
+     }
      form{
         display: flex;
         flex-direction: column;
@@ -148,6 +151,7 @@ body{
             padding-bottom:  8px;
             border: none;
             border-bottom: 1px solid rgba(0, 0, 0, 1);
+            font-family: var(--font-family-poppins);
         }
     }
    }
