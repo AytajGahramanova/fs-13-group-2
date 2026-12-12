@@ -327,7 +327,7 @@ body {
     height: 781px;
     gap: 40px;
 
-    .form-header{
+    .form-header {
       h5 {
         width: 100%;
         font-family: var(--font-family-inter);
@@ -336,7 +336,7 @@ body {
         line-height: 30px;
         margin-bottom: 24px;
       }
-  
+
       p {
         font-family: var(--font-family-poppins);
         font-size: 16px;
@@ -905,3 +905,202 @@ body {
 }
 
 /* ? Contact end */
+
+/* ? Wishlist start */
+
+.wishlist-section {
+  margin-top: 80px;
+  margin-bottom: 80px;
+
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      .title-icon {
+        width: 20px;
+        height: 40px;
+        background: var(--color-secondary3);
+        border-radius: 4px;
+      }
+
+      h2 {
+        font-family: var(--font-family-poppins);
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 26px;
+        letter-spacing: 0%;
+        text-align: center;
+      }
+    }
+
+    .see-all {
+      padding: 16px 48px;
+      border: 1px solid #00000080;
+      background-color: white;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: var(--font-family-poppins);
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+    }
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+
+    .product-card {
+
+      .product-image {
+        height: 200px;
+        background: #f5f5f5;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 4px 4px 0 0;
+
+        img {
+          width: 85%;
+          height: 85%;
+          object-fit: contain;
+        }
+
+        .discount,
+        .new {
+          position: absolute;
+          top: 12px;
+          left: 12px;
+          padding: 4px 12px;
+          border-radius: 4px;
+          color: #fafafa;
+          font-family: var(--font-family-poppins);
+          font-size: 12px;
+          line-height: 18px;
+          letter-spacing: 0%;
+        }
+
+        .discount {
+          background: var(--color-secondary3);
+        }
+
+        .new {
+          background: var(--color-button);
+        }
+
+        .quick-view {
+          position: absolute;
+          top: 12px;
+          right: 12px;
+          width: 34px;
+          height: 34px;
+          background: white;
+          border: none;
+          border-radius: 50%;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          img {
+            width: 24px;
+            height: 24px;
+          }
+        }
+      }
+
+      .add-to-cart {
+        width: 100%;
+        height: 40px;
+        background-color: #000;
+        color: white;
+        border: none;
+        font-size: 13px;
+        cursor: pointer;
+        border-bottom-right-radius: 4px;
+        border-bottom-left-radius: 4px;
+        padding: 8px 0;
+        font-family: var(--font-family-poppins);
+        font-size: 12px;
+        line-height: 18px;
+        letter-spacing: 0%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      h3 {
+        margin-top: 16px;
+        margin-bottom: 8px;
+        font-family: var(--font-family-poppins);
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+      }
+
+      .price {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 8px;
+
+        span {
+          font-family: var(--font-family-poppins);
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: var(--color-secondary3);
+        }
+
+        del {
+          font-family: var(--font-family-poppins);
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          letter-spacing: 0%;
+          color: #7f7f7f;
+        }
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        .stars {
+          display: flex;
+          align-items: center;
+          gap: 4px;
+        }
+
+        small {
+          font-family: var(--font-family-poppins);
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 21px;
+          letter-spacing: 0%;
+          color: #7f7f7f;
+        }
+      }
+    }
+  }
+}
+
+.just-for-you{
+  margin-bottom: 140px;
+}
+
+/* ? Wishlist end */
