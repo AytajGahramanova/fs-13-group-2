@@ -1538,7 +1538,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 32px;
-    width: 737px;
+    width: calc(100% - 340px);
 
     .contact-inputs {
       display: flex;
