@@ -7,13 +7,9 @@
   --color-text1: #fafafa;
   --color-text2: #7d8184;
   --color-secondary1: #f5f5f5;
-  --color-secondary2: #fefaf1;
   --color-secondary3: #db4444;
   --color-button: #00ff66;
-  --color-button1: #00ff66;
-  --color-button2: #db4444;
   --color-button-hover: #e93131;
-  --color-button-hover2: #a0bce0;
   --box-shadow1: 0px 2px 10px 2px #00000033;
   --box-shadow2: 0px 1px 13px 0px #0000000d;
   --font-family-poppins: "Poppins", sans-serif;
@@ -48,7 +44,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: #fafafa;
+    color: var(--color-text1);
 
     .header-promo {
       display: flex;
@@ -67,7 +63,7 @@ body {
         font-size: 14px;
         line-height: 24px;
         letter-spacing: 0%;
-        color: #fafafa;
+        color: var(--color-text1);
       }
     }
 
@@ -174,7 +170,7 @@ body {
     justify-content: space-between;
     margin-top: 80px;
     margin-bottom: 60px;
-    color: #fafafa;
+    color: var(--color-text1);
     gap: 12px;
 
     .footer-col {
@@ -204,7 +200,7 @@ body {
       }
 
       .footer-form {
-        border: 1.5px solid #fafafa;
+        border: 1.5px solid var(--color-text1);
         border-radius: 4px;
         display: flex;
         align-items: center;
@@ -232,7 +228,7 @@ body {
             font-weight: 400;
             font-size: 16px;
             line-height: 24px;
-            color: #fafafa;
+            color: var(--color-text1);
             transition: 200ms;
 
             &:hover {
@@ -296,14 +292,13 @@ body {
   margin-bottom: 140px;
 
   .hero-nav {
-
     .hero-menu {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 16px;
       width: 217px;
-      border-right: 0.5px solid #B3B3B3;
+      border-right: 0.5px solid #b3b3b3;
 
       padding-top: 40px;
       padding-right: 16px;
@@ -395,10 +390,8 @@ body {
       position: absolute;
       bottom: 11px;
       left: 365px;
-
     }
   }
-
 }
 
 /* hero section end */
@@ -496,7 +489,6 @@ body {
           position: absolute;
           top: 12px;
           right: 12px;
-
         }
       }
 
@@ -520,7 +512,7 @@ body {
           line-height: 24px;
 
           .product-card-price {
-            color: var(--color-button2);
+            color: var(--color-secondary3);
           }
 
           .product-card-old-price {
@@ -567,7 +559,7 @@ body {
       font-weight: 600;
       font-size: 16px;
       line-height: 20px;
-      color: var(--color-button1);
+      color: var(--color-button);
       margin-bottom: 32px;
     }
 
@@ -613,7 +605,7 @@ body {
     }
 
     .music-banner-btn {
-      background-color: var(--color-button1);
+      background-color: var(--color-button);
       color: var(--color-text1);
       padding: 16px 48px;
       border: none;
@@ -749,7 +741,7 @@ body {
           position: absolute;
           top: 12px;
           left: 12px;
-          background-color: var(--color-button1);
+          background-color: var(--color-button);
           color: var(--color-text1);
           font-size: 12px;
           line-height: 18px;
@@ -887,7 +879,6 @@ body {
       line-height: 20px;
       color: var(--color-secondary3);
     }
-
   }
 
   .new-arrival-title {
@@ -902,7 +893,6 @@ body {
   }
 
   .new-arrival-cards {
-
     display: flex;
     gap: 30px;
     align-items: center;
@@ -912,10 +902,8 @@ body {
       position: relative;
       border-radius: 4px;
 
-
       .new-arrival-info {
         color: var(--color-text1);
-        bottom: 0;
         position: absolute;
         bottom: 32px;
         left: 32px;
@@ -931,7 +919,6 @@ body {
           font-size: 24px;
           line-height: 24px;
           letter-spacing: 3%;
-
         }
 
         .new-arrival-card-text {
@@ -1011,17 +998,10 @@ body {
         }
       }
     }
-
-
-
   }
-
-
 }
 
 /* new arrival end */
-
-
 
 /* ! Samir end */
 
@@ -1212,8 +1192,6 @@ body {
 }
 
 /* ?Azada end */
-
-/* ? About start */
 
 /* ? About start */
 
@@ -1564,7 +1542,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 32px;
-    width: 737px;
+    width: calc(100% - 340px);
 
     .contact-inputs {
       display: flex;
@@ -1607,7 +1585,7 @@ body {
       resize: none;
       border-radius: 4px;
       padding: 13px 0 13px 16px;
-      background: #f5f5f5;
+      background: var(--color-secondary1);
       border: none;
       outline: none;
     }
@@ -1628,7 +1606,7 @@ body {
         font-size: 16px;
         line-height: 24px;
         letter-spacing: 0%;
-        color: #fafafa;
+        color: var(--color-text1);
         background-color: var(--color-secondary3);
         border-radius: 4px;
         border: none;
@@ -1700,10 +1678,9 @@ body {
     gap: 30px;
 
     .product-card {
-
       .product-image {
         height: 200px;
-        background: #f5f5f5;
+        background: var(--color-secondary1);
         position: relative;
         display: flex;
         align-items: center;
@@ -1723,7 +1700,7 @@ body {
           left: 12px;
           padding: 4px 12px;
           border-radius: 4px;
-          color: #fafafa;
+          color: var(--color-text1);
           font-family: var(--font-family-poppins);
           font-size: 12px;
           line-height: 18px;
@@ -1910,14 +1887,15 @@ body {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
 
-  .cart-status-icon {
-    position: absolute;
-    top: -6px;
-    left: -8px;
-    width: 24px;
-    height: 24px;
-  }
+.cart-status-icon {
+  position: absolute;
+  top: -6px;
+  left: -8px;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
 }
 
 .cart-qty-input {
@@ -1993,6 +1971,7 @@ body {
   font-size: 16px;
   font-weight: 500;
   line-height: 24px;
+  white-space: nowrap;
   cursor: pointer;
 }
 
