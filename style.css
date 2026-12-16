@@ -113,6 +113,7 @@ body {
 
         .header-menu-item {
           list-style: none;
+          overflow: hidden;
 
           .header-menu-link {
             font-weight: 400;
@@ -121,12 +122,28 @@ body {
             text-decoration: none;
             color: #000000;
             transition: 250ms;
+            position: relative;
+            overflow: hidden;
+          }
+
+          .header-menu-link::after {
+            content: "";
+            position: absolute;
+            bottom: 0px;
+            left: -100%;
+            transition: 200ms;
+            width: 100%;
+            background-color: var(--color-secondary3);
+            overflow: hidden;
           }
 
           .header-menu-link:hover {
-            text-decoration: underline var(--color-button-hover);
-            text-underline-offset: 5px;
             color: var(--color-button-hover);
+
+            &::after {
+              left: 0;
+              height: 1px;
+            }
           }
         }
       }
